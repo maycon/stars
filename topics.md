@@ -139,6 +139,7 @@
 - [telegram-bot](#telegram-bot)
 - [terminal](#terminal)
 - [testing](#testing)
+- [tiktok](#tiktok)
 - [trading](#trading)
 - [twitter](#twitter)
 - [typescript](#typescript)
@@ -1305,6 +1306,10 @@
 - [DeviceFarmer/stf](https://github.com/DeviceFarmer/stf) - Control and manage Android devices from your browser.
 - [lk-geimfari/mimesis](https://github.com/lk-geimfari/mimesis) - Mimesis is a Python library for generating fake but realistic data in multiple languages and locales.
 - [S2E/s2e](https://github.com/S2E/s2e) - S2E: A platform for multi-path program analysis with selective symbolic execution.
+
+## tiktok 
+
+- [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) - 100+ open-source clones of popular sites like Airbnb, Amazon, Instagram, Netflix, Tiktok, Spotify, Whatsapp, Youtube etc. See source code, demo links, tech stack, github stars.
 
 ## trading 
 
