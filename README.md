@@ -427,6 +427,7 @@
 
 ## Rust 
 
+- [arturoaguileraa/sift-llm](https://github.com/arturoaguileraa/sift-llm) - Local PII gateway for AI coding agents: redacts secrets and personal data before prompts leave your machine.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) - Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
 - [hahwul/dalfox](https://github.com/hahwul/dalfox) - 🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.
